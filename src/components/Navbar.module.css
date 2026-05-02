@@ -1,0 +1,67 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 40px;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: bold;
+  color: #01A84D;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.links li {
+  cursor: pointer;
+  color: #262626;
+  font-size: 15px;
+}
+
+.links li.active {
+  color: #01A84D;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.register {
+  background: none;
+  border: none;
+  color: #01A84D;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.signup {
+  background-color: #01A84D;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
